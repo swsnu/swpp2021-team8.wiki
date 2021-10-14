@@ -33,15 +33,15 @@ In general, we are targeting people who want to subscribe to OTT services but th
 
 ## User Stories<br />
 ### Story #1<br />
-Feature: Log in
-Actor: Those who want to use the ‘Subroker’ service
-Precondition: User has signed up before, but has not logged in yet & is in the Login/Sign up screen.
-Scenario:
-When a user enters ‘Subroker’ website or tries to enter some other page of ‘Subroker’, the system displays log-in screen.
-User inputs email and password
-System checks inputs for validation.
-If either id or password is wrong, error message pops up and the user returns to log-in page.
-If id and password are both correct, the user is redirected to the main page.
+Feature: Log in<br />
+Actor: Those who want to use the ‘Subroker’ service<br />
+Precondition: User has signed up before, but has not logged in yet & is in the Login/Sign up screen.<br />
+Scenario:<br />
+1. When a user enters ‘Subroker’ website or tries to enter some other page of ‘Subroker’, the system displays log-in screen.
+2. User inputs email and password
+3. System checks inputs for validation.
+4. If either id or password is wrong, error message pops up and the user returns to log-in page.
+5. If id and password are both correct, the user is redirected to the main page.
  
 ### Story #2<br />
 Feature: Sign up
