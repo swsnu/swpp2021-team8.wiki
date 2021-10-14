@@ -37,7 +37,7 @@ In general, we are targeting people who want to subscribe to OTT services but th
 * Feature: Log in
 * Actor: Those who want to use the ‘Subroker’ service
 * Precondition: User has signed up before, but has not logged in yet & is in the Login/Sign up screen.
-#### Scenario:<br />
+#### Scenario:
 1. When a user enters ‘Subroker’ website or tries to enter some other page of ‘Subroker’, the system displays log-in screen.
 2. User inputs email and password
 3. System checks inputs for validation.
@@ -62,59 +62,62 @@ In general, we are targeting people who want to subscribe to OTT services but th
 #### Acceptance Test:
 * **Given** that the user has provided satisfactory login credentials (i.e. proper email, username and password)
 * **When** the user clicks on create account button
-* **Then** the system should create a new user entry in the database associated with the login credentials provided
+* **Then** the system should create a new user entry in the database associated with the login credentials provided<br />
 (All features/stories from this point onward require the user to be logged in as a precondition)
 
 ### Story #3<br />
-Feature: Log out
-Actor: Those who want to exit the ‘Subroker’ page
-Precondition: User is in any page of ‘Subroker’
-Scenario:
-When a user clicks the logout button from anywhere in the ‘Subroker’ website, the user is redirected to the login page.
+#### Meta Specs:
+* Feature: Log out
+* Actor: Those who want to exit the ‘Subroker’ page
+* Precondition: User is in any page of ‘Subroker’
+#### Scenario:
+1. When a user clicks the logout button from anywhere in the ‘Subroker’ website, the user is redirected to the login page.
 
 
 ### Story #4<br />
-Feature: Group Creation
-Actor: Those who want to be a group leader and create a new group.
-Precondition: A User is logged in.
-Scenario:
-User clicks a ‘Create a Group’’ button on the group list page.
-User is redirected to a group creation page and selects a OTT service from a list of icons to make a group with
-User selects a membership plan (deactivated until the user selects an OTT service) from a drop-down menu, which is determined from the previously selected OTT service.
-User selects the number of group members from a drop-down menu, and types in a monthly payment fee. The maximum group member in the list is determined from the previously selected membership plan Also, he or she selects the subscription period of the group from the date selection field.
-User selects whether the group is public or private from a checkbox. If he or she selects a private, group password field and group password check field appears. User types in a password twice, and if two passwords are not identical, an “Invalid” message is displayed.
-User types in a group name and a group description in each field.
-User clicks the “Confirm” button. a pop-up displays “Group creation succeeded” or “Group creation failed”. If group creation is successful, the group information that the user provided is saved in DB and the group is shown on the group list page.
-Exceptions:
-The two group passwords the user typed in doesn’t match.
-User clicks “Cancel” button”
-Acceptance Test:
-Given a logged in user selects and types in the group information (OTT service, membership plan, number of group members, subscription period, price, public/private, and optionally group password)
-When the user clicks “Confirm” button
-Then the system creates an entry in DB with the information the user provided, and displays whether the creation process is successful or not.
+#### Meta Specs:
+* Feature: Group Creation
+* Actor: Those who want to be a group leader and create a new group.
+* Precondition: A User is logged in.
+#### Scenario:
+1. User clicks a ‘Create a Group’’ button on the group list page.
+2. User is redirected to a group creation page and selects a OTT service from a list of icons to make a group with
+3. User selects a membership plan (deactivated until the user selects an OTT service) from a drop-down menu, which is determined from the previously selected OTT service.
+4. User selects the number of group members from a drop-down menu, and types in a monthly payment fee. The maximum group member in the list is determined from the previously selected membership plan Also, he or she selects the subscription period of the group from the date selection field.
+5. User selects whether the group is public or private from a checkbox. If he or she selects a private, group password field and group password check field appears. User types in a password twice, and if two passwords are not identical, an “Invalid” message is displayed.
+6. User types in a group name and a group description in each field.
+7. User clicks the “Confirm” button. a pop-up displays “Group creation succeeded” or “Group creation failed”. If group creation is successful, the group information that the user provided is saved in DB and the group is shown on the group list page.
+#### Exceptions:
+* The two group passwords the user typed in doesn’t match.
+* User clicks “Cancel” button”
+#### Acceptance Test:
+* **Given** a logged in user selects and types in the group information (OTT service, membership plan, number of group members, subscription period, price, public/private, and optionally group password)
+* **When** the user clicks “Confirm” button
+* **Then** the system creates an entry in DB with the information the user provided, and displays whether the creation process is successful or not.
  
 ### Story #5<br />
-Feature: Group Edit
-Actor: Those who want to modify the group information.
-Precondition: A User is the leader of the group to edit.
-Scenario:
-User clicks a ‘Edit a Group’’ button on the group detail page. This button is only shown to the group leader.
-User is redirected to a group edit page, which already contains every information about the group in the drop-down menus and text fields.
-User modifies the information on each field, except the OTT service and the membership plan. Aslo, user cannot decrease the maximum number of group members below current number of group members.
-If there is any difference from original data, a confirm button is activated. Otherwise, the confirm button is deactivated and only a cancel button is activated.
-User clicks the “Confirm” button. a pop-up displays “Group edit succeeded” or “Group edit failed”. If group edit is successful, the group information that the user modified is saved in DB and the changed group information is shown on the group list and group detail page.
-Exceptions:
-The two group passwords the user typed in doesn’t match.
-User clicks “Cancel” button”
-If a modified maximum number of group members is less than the current number of group members due to a new member joining during the modification, an error message is displayed and returned to the edit page.
-Acceptance Test:
-Given a logged in user is in the group detail page of a group which the user is a group leader.
-When the user clicks “Edit a Group” button
-Then the user is redirected to the group edit page, which is the same form with group creation page, but all the fields are filled with the group information  (OTT service, membership plan, number of group members, subscription period, price, public/private, and optionally group password)
- 
-Given a logged in, group leader user modifies the group information in a group edit page
-When the user clicks “Confirm” button
-Then the system modifies an entry in DB with the information the user provided, and displays whether the edit process is successful or not.
+#### Meta Specs:
+* Feature: Group Edit
+* Actor: Those who want to modify the group information.
+* Precondition: A User is the leader of the group to edit.
+#### Scenario:
+1. User clicks a ‘Edit a Group’’ button on the group detail page. This button is only shown to the group leader.
+2. User is redirected to a group edit page, which already contains every information about the group in the drop-down menus and text fields.
+3. User modifies the information on each field, except the OTT service and the membership plan. Aslo, user cannot decrease the maximum number of group members below current number of group members.
+4. If there is any difference from original data, a confirm button is activated. Otherwise, the confirm button is deactivated and only a cancel button is activated.
+5. User clicks the “Confirm” button. a pop-up displays “Group edit succeeded” or “Group edit failed”. If group edit is successful, the group information that the user modified is saved in DB and the changed group information is shown on the group list and group detail page.
+#### Exceptions:
+* The two group passwords the user typed in doesn’t match.
+* User clicks “Cancel” button”
+* If a modified maximum number of group members is less than the current number of group members due to a new member joining during the modification, an error message is displayed and returned to the edit page.
+#### Acceptance Test:
+* **Given** a logged in user is in the group detail page of a group which the user is a group leader.
+* **When** the user clicks “Edit a Group” button
+* **Then** the user is redirected to the group edit page, which is the same form with group creation page, but all the fields are filled with the group information  (OTT service, membership plan, number of group members, subscription period, price, public/private, and optionally group password)
+ ```
+* **Given** a logged in, group leader user modifies the group information in a group edit page
+* **When** the user clicks “Confirm” button
+* **Then** the system modifies an entry in DB with the information the user provided, and displays whether the edit process is successful or not.
  
 ### Story #6<br />
 Feature: Group Deletion
