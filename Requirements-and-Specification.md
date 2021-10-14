@@ -1,5 +1,5 @@
 # Requirements and Specification
-Document Revision History
+Document Revision History<br />
 Rev. 1.0 '10/14/2021` - initial version
 
 ## Project Abstraction<br />
@@ -31,8 +31,8 @@ In general, we are targeting people who want to subscribe to OTT services but th
 * Every monthly payment of all participating groups are managed and organized in each user’s page.
 * Fancy and attractive user interface based on color gradation theme which is also easy to use.
 
-## User Stories
-Story # 1
+## User Stories<br />
+### Story #1<br />
 Feature: Log in
 Actor: Those who want to use the ‘Subroker’ service
 Precondition: User has signed up before, but has not logged in yet & is in the Login/Sign up screen.
@@ -43,7 +43,7 @@ System checks inputs for validation.
 If either id or password is wrong, error message pops up and the user returns to log-in page.
 If id and password are both correct, the user is redirected to the main page.
  
-Story # 2
+### Story #2<br />
 Feature: Sign up
 Actor: Those who want to use the ‘Subroker’ service
 Precondition: User does not have an account yet & is in the Login/Sign up screen
@@ -229,7 +229,7 @@ Given a list of movies that the user likes.
 When a new movie is added to the list
 Then the list of recommended movies show on the “Recommendations” list.
 
-User Interface Requirements
+## User Interface Requirements<br />
 Interface overview (built with Figma) : link
 Information & Interactions for major views
 
