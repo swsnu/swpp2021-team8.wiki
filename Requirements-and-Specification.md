@@ -1,6 +1,6 @@
 # Requirements and Specification
 Document Revision History<br />
-Rev. 1.0 '10/14/2021` - initial version
+Rev. 1.0. `10/14/2021`
 
 ## Project Abstraction<br />
 **Subroker** is a service which gathers and maintains groups for subscribing OTT service. It also provides personal content recommendations, and suggests OTT services which have those contents. Users can create, edit and join the groups, and manage every group that he or she owns or participates in on the user information page. Monthly subscription fee and payment schedule is organized and easily checked from this page, too. Favorite movies list is available for each user, and a machine learning algorithm recommends new movies according to this list.
@@ -48,19 +48,19 @@ Feature: Sign up
 Actor: Those who want to use the ‘Subroker’ service
 Precondition: User does not have an account yet & is in the Login/Sign up screen
 Scenario:
-User clicks the ‘sign in’ button on the log-in page.
-User is redirected to a sign-in form page and asked to fill in a form with email, password and username.
-When they have provided satisfactory login credentials, the user may click on the ‘create account’ button.
-If the user types in an email or an username that’s already taken, a pop up will guide the user to type in another email address or another username. If the password the user typed in twice does not match each other, a pop up will guide the user to check the password.
-If all email, password and username are valid, the user is redirected to the login page, and a new account is created.
+  1. User clicks the ‘sign in’ button on the log-in page.
+  2. User is redirected to a sign-in form page and asked to fill in a form with email, password and username.
+  3. When they have provided satisfactory login credentials, the user may click on the ‘create account’ button.
+  4. If the user types in an email or an username that’s already taken, a pop up will guide the user to type in another email address or another username. If the password the user typed in twice does not match each other, a pop up will guide the user to check the password.
+  5. If all email, password and username are valid, the user is redirected to the login page, and a new account is created.
 Exceptions:
-The email or username the user typed in is already taken.
-The two passwords the user typed in doesn’t match.
-User exits without finishing the process
+* The email or username the user typed in is already taken.
+* The two passwords the user typed in doesn’t match.
+* User exits without finishing the process
 Acceptance Test:
-Given that the user has provided satisfactory login credentials (i.e. proper email, username and password)
-When the user clicks on create account button
-Then the system should create a new user entry in the database associated with the login credentials provided
+**Given** that the user has provided satisfactory login credentials (i.e. proper email, username and password)
+**When** the user clicks on create account button
+**Then** the system should create a new user entry in the database associated with the login credentials provided
 (All features/stories from this point onward require the user to be logged in as a precondition)
 
 ### Story #3<br />
@@ -74,6 +74,7 @@ When a user clicks the logout button from anywhere in the ‘Subroker’ website
 ### Story #4<br />
 Feature: Group Creation
 Actor: Those who want to be a group leader and create a new group.
+Precondition: A User is logged in.
 Scenario:
 User clicks a ‘Create a Group’’ button on the group list page.
 User is redirected to a group creation page and selects a OTT service from a list of icons to make a group with
