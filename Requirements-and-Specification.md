@@ -63,7 +63,7 @@ When the user clicks on create account button
 Then the system should create a new user entry in the database associated with the login credentials provided
 (All features/stories from this point onward require the user to be logged in as a precondition)
 
-Story # 3
+### Story #3<br />
 Feature: Log out
 Actor: Those who want to exit the ‘Subroker’ page
 Precondition: User is in any page of ‘Subroker’
@@ -71,7 +71,7 @@ Scenario:
 When a user clicks the logout button from anywhere in the ‘Subroker’ website, the user is redirected to the login page.
 
 
-Story # 4
+### Story #4<br />
 Feature: Group Creation
 Actor: Those who want to be a group leader and create a new group.
 Scenario:
@@ -90,7 +90,7 @@ Given a logged in user selects and types in the group information (OTT service, 
 When the user clicks “Confirm” button
 Then the system creates an entry in DB with the information the user provided, and displays whether the creation process is successful or not.
  
-Story # 5
+### Story #5<br />
 Feature: Group Edit
 Actor: Those who want to modify the group information.
 Precondition: A User is the leader of the group to edit.
@@ -113,7 +113,7 @@ Given a logged in, group leader user modifies the group information in a group e
 When the user clicks “Confirm” button
 Then the system modifies an entry in DB with the information the user provided, and displays whether the edit process is successful or not.
  
-Story # 6
+### Story #6<br />
 Feature: Group Deletion
 Actor: Those who want to delete a group
 Precondition:  A User is the leader of the group to delete.
@@ -129,7 +129,7 @@ When the user clicks “Delete a Group” - “Confirm” button
 Then the system deletes an entry in DB with the information of the group, and displays whether the delete process is successful or not.
 
 
-Story # 7
+### Story #7<br />
 Feature: Group Search
 Actor: Those who want to search for groups
 Scenario:
@@ -146,7 +146,8 @@ Acceptance Test:
 Given that the user has set some filters,
 When the user clicks on Search button, 
 Then the system should show the filtered group list from the database
-Story # 8
+
+### Story #8 <br />
 Feature: Group Join
 Actor: Those who want to join a new subscription group
 Precondition: User is not a member of the target group
@@ -168,9 +169,7 @@ When the user clicks on Join button,
 Then The system updates the participant list of the target group, and the group list of the user in the database, and the user may view the target group in his/her myPage, and view the updated participant list, exit button in the group detail page
  
  
-
-
-Story #9
+### Story #9 <br />
 
 Feature: Manage groups that users are currently joining
 
@@ -188,7 +187,7 @@ When the user clicks one of the groups, the user is redirected to the “Group d
 On the Right side of the page, there is a calendar which provides the user with next payment infos.
 
 
-Story #10
+### Story #10<br />
 
 Feature: Quit group
 
@@ -209,7 +208,7 @@ Given that the user that is one of group members(not leader) is on the “group 
 When the user clicks on the “leave group” button and clicks “yes” on the modal
 Then the user’s info is deleted from the group database, and that group can recruit a new member.
 
-Story # 11
+### Story #11<br />
 Feature: Content recommendation
 Actor: Those who want to get content recommendation
 Precondition:  A User is logged in to the service, and in the “My Page” page.
