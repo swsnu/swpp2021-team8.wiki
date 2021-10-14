@@ -114,44 +114,45 @@ In general, we are targeting people who want to subscribe to OTT services but th
 * **Given** a logged in user is in the group detail page of a group which the user is a group leader.
 * **When** the user clicks “Edit a Group” button
 * **Then** the user is redirected to the group edit page, which is the same form with group creation page, but all the fields are filled with the group information  (OTT service, membership plan, number of group members, subscription period, price, public/private, and optionally group password)
-<br />
+
 * **Given** a logged in, group leader user modifies the group information in a group edit page
 * **When** the user clicks “Confirm” button
 * **Then** the system modifies an entry in DB with the information the user provided, and displays whether the edit process is successful or not.
  
 ### Story #6<br />
-Feature: Group Deletion
-Actor: Those who want to delete a group
-Precondition:  A User is the leader of the group to delete.
-Scenario:
-User clicks a ‘Delete a Group’’ button on the group detail page. This button is only shown to the group leader.
-Confirmation pop-up with confirm and cancel button shows up. If the user clicks the cancel button, the pop-up goes down and gets back to the group detail page.
-User clicks the “Confirm” button. a pop-up displays “Group delete succeeded” or “Group delete failed”. If group delete is successful, the group information of the group is deleted from DB and the group disappears from the group list page.
-Exceptions:
-User clicks “cancel” button”
-Acceptance Test:
-Given a logged in user is in the group detail page of a group which the user is a group leader.
-When the user clicks “Delete a Group” - “Confirm” button
-Then the system deletes an entry in DB with the information of the group, and displays whether the delete process is successful or not.
-
+#### Meta Specs:
+* Feature: Group Deletion
+* Actor: Those who want to delete a group
+* Precondition:  A User is the leader of the group to delete.
+#### Scenario:
+1. User clicks a ‘Delete a Group’’ button on the group detail page. This button is only shown to the group leader.
+2. Confirmation pop-up with confirm and cancel button shows up. If the user clicks the cancel button, the pop-up goes down and gets back to the group detail page.
+3. User clicks the “Confirm” button. a pop-up displays “Group delete succeeded” or “Group delete failed”. If group delete is successful, the group information of the group is deleted from DB and the group disappears from the group list page.
+#### Exceptions:
+* User clicks “cancel” button”
+#### Acceptance Test:
+* **Given** a logged in user is in the group detail page of a group which the user is a group leader.
+* **When** the user clicks “Delete a Group” - “Confirm” button
+* **Then** the system deletes an entry in DB with the information of the group, and displays whether the delete process is successful or not.
 
 ### Story #7<br />
-Feature: Group Search
-Actor: Those who want to search for groups
-Scenario:
-User wants to search for some groups in the group list page.
-User types some keywords in the search engine, or types nothing
-User also can click the Filter button.
-If the user clicks the filter button, a filter list opens in the group list page.
-The filter list has several categories in a row, and each category has several keywords, or ranges.
-User can click the checkbox in some categories(ex: OTT, membership, public/private, etc), or set a range in other categories(ex: fee, time span, # members). the user can click multiple keywords in a category.
-User can click the ‘Search’ button with search keyword and filters.
-If the user clicks the Search button, groups satisfying the condition are listed in the group list page.
-If there is no group for the condition, ‘No group’ message appears on the list.
-Acceptance Test:
-Given that the user has set some filters,
-When the user clicks on Search button, 
-Then the system should show the filtered group list from the database
+#### Meta Specs:
+* Feature: Group Search
+* Actor: Those who want to search for groups
+#### Scenario:
+1. User wants to search for some groups in the group list page.
+2. User types some keywords in the search engine, or types nothing
+3. User also can click the Filter button.
+4. If the user clicks the filter button, a filter list opens in the group list page.
+5. The filter list has several categories in a row, and each category has several keywords, or ranges.
+6. User can click the checkbox in some categories(ex: OTT, membership, public/private, etc), or set a range in other categories(ex: fee, time span, # members). the user can click multiple keywords in a category.
+7. User can click the ‘Search’ button with search keyword and filters.
+8. If the user clicks the Search button, groups satisfying the condition are listed in the group list page.
+9. If there is no group for the condition, ‘No group’ message appears on the list.
+#### Acceptance Test:
+* **Given** that the user has set some filters,
+* **When** the user clicks on Search button, 
+* **Then** the system should show the filtered group list from the database
 
 ### Story #8 <br />
 Feature: Group Join
