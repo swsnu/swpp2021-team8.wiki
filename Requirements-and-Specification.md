@@ -2,36 +2,36 @@
 Document Revision History
 Rev. 1.0 '10/14/2021` - initial version
 
-# Project Abstraction<br />
+## Project Abstraction<br />
 **Subroker** is a service which gathers and maintains groups for subscribing OTT service. It also provides personal content recommendations, and suggests OTT services which have those contents. Users can create, edit and join the groups, and manage every group that he or she owns or participates in on the user information page. Monthly subscription fee and payment schedule is organized and easily checked from this page, too. Favorite movies list is available for each user, and a machine learning algorithm recommends new movies according to this list.
 
-# Customer<br />
+## Customer<br />
 In general, we are targeting people who want to subscribe to OTT services but think that paying 10 bucks alone per month is too much. With Subroker, people can find and join groups for OTT services that they want to use, and they can even create a new group as a group leader. Also, we expect people who want to know which contents would fit for them based on their favorite contents use our service.
 
-# Market Competitors<br />
+## Market Competitors<br />
 * **Buts**
   * Similarly people can create and join groups for OTT services 
   * Only for group making and managing
   * Users cannot get information about contents and OTT services.
 
-4Flix
-OTT service community with subscription group gathering forum.
-Interface and functionality is not optimized for subscription groups.
-Only for gathering groups, so it lacks group management features.
-.
-Carrots/Every Time
-People create posts looking for group members.
-They have to chat through the app.
+* **4Flix**
+  * OTT service community with subscription group gathering forum.
+  * Interface and functionality is not optimized for subscription groups.
+  * Only for gathering groups, so it lacks group management features.
 
-Differentiation from competitors.
-With Subroker, people can find which platforms are available for the content that they wish to watch.
-People can search and filter groups easily.
-Subroker has a content recommendation feature based on user data.
-Subroker provides a list of OTT services which has recommended contents.
-Every monthly payment of all participating groups are managed and organized in each user’s page.
-Fancy and attractive user interface based on color gradation theme which is also easy to use.
+* **Carrots/Every Time**
+  * People create posts looking for group members.
+  * They have to chat through the app.
 
-User Stories
+### Differentiation from competitors.<br />
+* With Subroker, people can find which platforms are available for the content that they wish to watch.
+* People can search and filter groups easily.
+* Subroker has a content recommendation feature based on user data.
+* Subroker provides a list of OTT services which has recommended contents.
+* Every monthly payment of all participating groups are managed and organized in each user’s page.
+* Fancy and attractive user interface based on color gradation theme which is also easy to use.
+
+## User Stories
 Story # 1
 Feature: Log in
 Actor: Those who want to use the ‘Subroker’ service
