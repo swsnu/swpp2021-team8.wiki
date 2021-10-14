@@ -33,7 +33,7 @@ In general, we are targeting people who want to subscribe to OTT services but th
 
 ## User Stories<br />
 ### Story #1<br />
-#### Meta Specs
+#### Meta Specs:
 * Feature: Log in
 * Actor: Those who want to use the ‘Subroker’ service
 * Precondition: User has signed up before, but has not logged in yet & is in the Login/Sign up screen.
@@ -45,7 +45,7 @@ In general, we are targeting people who want to subscribe to OTT services but th
 5. If id and password are both correct, the user is redirected to the main page.
  
 ### Story #2<br />
-#### Meta Specs
+#### Meta Specs:
 * Feature: Sign up
 * Actor: Those who want to use the ‘Subroker’ service
 * Precondition: User does not have an account yet & is in the Login/Sign up screen
