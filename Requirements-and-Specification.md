@@ -228,21 +228,21 @@ In general, we are targeting people who want to subscribe to OTT services but th
 * **Then** the list of recommended movies show on the “Recommendations” list.
 
 ## User Interface Requirements<br />
-Interface overview (built with Figma) : link
-Information & Interactions for major views
-
-
-User Flows for major Tasks
-Story#4 Create a new group
-
-
-Story#5 Edit a group
-
-Story#8 Join a group
-
-Story#10 Quit my group
-
-Story#11 Get contents recommendation
-
+**Interface overview (built with Figma) : [link](https://www.figma.com/proto/p2QpjLgPHn0shFwRTQITSk/소개원실?page-id=0%3A1&node-id=2%3A2&viewport=241%2C48%2C0.06&scaling=min-zoom&starting-point-node-id=2%3A2)**
+### Information & Interactions for major views
+![UI Specification_1](https://github.com/swsnu/swpp2021-team8/blob/master/UI/Screen%20Shot%202021-10-14%20at%2010.01.18%20PM.png)
+![UI Specification_2](https://github.com/swsnu/swpp2021-team8/blob/master/UI/Screen%20Shot%202021-10-14%20at%201.28.47%20PM.png)
+![UI Specification_3](https://github.com/swsnu/swpp2021-team8/blob/master/UI/Screen%20Shot%202021-10-14%20at%201.28.56%20PM.png)
+### User Flows for major Tasks
+* **Story#4** Create a new group
+![UI Specification_4](https://github.com/swsnu/swpp2021-team8/blob/master/UI/Create%20Group.png)
+* **Story#5** Edit a group
+![UI Specification_5](https://github.com/swsnu/swpp2021-team8/blob/master/UI/Edit%20Group.png)
+* **Story#8** Join a group
+![UI Specification_6](https://github.com/swsnu/swpp2021-team8/blob/master/UI/Join%20Group.png)
+* **Story#10** Quit my group
+![UI Specification_7](https://github.com/swsnu/swpp2021-team8/blob/master/UI/Quit%20Group.png)
+* **Story#11** Get contents recommendation
+![UI Specification_8](https://github.com/swsnu/swpp2021-team8/blob/master/UI/Get%20contents%20recommendation.png)
 
 
