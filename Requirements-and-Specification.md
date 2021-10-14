@@ -114,7 +114,7 @@ In general, we are targeting people who want to subscribe to OTT services but th
 * **Given** a logged in user is in the group detail page of a group which the user is a group leader.
 * **When** the user clicks “Edit a Group” button
 * **Then** the user is redirected to the group edit page, which is the same form with group creation page, but all the fields are filled with the group information  (OTT service, membership plan, number of group members, subscription period, price, public/private, and optionally group password)
- ```
+<br />
 * **Given** a logged in, group leader user modifies the group information in a group edit page
 * **When** the user clicks “Confirm” button
 * **Then** the system modifies an entry in DB with the information the user provided, and displays whether the edit process is successful or not.
