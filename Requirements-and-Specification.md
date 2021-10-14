@@ -1,15 +1,18 @@
+# Requirements and Specification
 Document Revision History
-Rev. 1.0 2021-10-14 - initial version
+Rev. 1.0 '10/14/2021` - initial version
 
-Project Abstraction
-Subroker is a service which gathers and maintains groups for subscribing OTT service. It also provides personal content recommendations, and suggests OTT services which have those contents. Users can create, edit and join the groups, and manage every group that he or she owns or participates in on the user information page. Monthly subscription fee and payment schedule is organized and easily checked from this page, too. Favorite movies list is available for each user, and a machine learning algorithm recommends new movies according to this list.
-Customer
+# Project Abstraction<br />
+**Subroker** is a service which gathers and maintains groups for subscribing OTT service. It also provides personal content recommendations, and suggests OTT services which have those contents. Users can create, edit and join the groups, and manage every group that he or she owns or participates in on the user information page. Monthly subscription fee and payment schedule is organized and easily checked from this page, too. Favorite movies list is available for each user, and a machine learning algorithm recommends new movies according to this list.
+
+# Customer<br />
 In general, we are targeting people who want to subscribe to OTT services but think that paying 10 bucks alone per month is too much. With Subroker, people can find and join groups for OTT services that they want to use, and they can even create a new group as a group leader. Also, we expect people who want to know which contents would fit for them based on their favorite contents use our service.
-Market Competitors
-Buts
-Similarly people can create and join groups for OTT services 
-Only for group making and managing
-Users cannot get information about contents and OTT services.
+
+# Market Competitors<br />
+* **Buts**
+  * Similarly people can create and join groups for OTT services 
+  * Only for group making and managing
+  * Users cannot get information about contents and OTT services.
 
 4Flix
 OTT service community with subscription group gathering forum.
