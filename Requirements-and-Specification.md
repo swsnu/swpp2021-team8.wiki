@@ -1,5 +1,4 @@
-# Requirements and Specification
-Document Revision History<br />
+## Document Revision History<br />
 Rev. 1.0. `10/14/2021`
 
 ## Project Abstraction<br />
@@ -155,85 +154,78 @@ In general, we are targeting people who want to subscribe to OTT services but th
 * **Then** the system should show the filtered group list from the database
 
 ### Story #8 <br />
-Feature: Group Join
-Actor: Those who want to join a new subscription group
-Precondition: User is not a member of the target group
-Scenario:
-User watches the group list page and chooses a group that the user wants to join.
-User clicks the group on the group list page.
-If the group is ‘private’, a prompt comes up and the user should type the right password in it.
-User is redirected to the group detail page and reads details of the group.
-Since the user has not joined the group, there is a ‘Join’ button rather than an ‘Exit’ button.
-If the group is full, the ‘Join’ button is not activated.
-User can click the ‘Join’ button If the user is satisfied with the condition of the group.
-If the user clicks the button, the user joins the group. The user is still in the group detail page.
-Exceptions:
-The password user typed in is wrong
-Another user joins before the user clicks the join button
-Acceptance Test:
-Given that the user is satisfied with the condition,
-When the user clicks on Join button, 
-Then The system updates the participant list of the target group, and the group list of the user in the database, and the user may view the target group in his/her myPage, and view the updated participant list, exit button in the group detail page
+#### Meta Specs:
+* Feature: Group Join
+* Actor: Those who want to join a new subscription group
+* Precondition: User is not a member of the target group
+#### Scenario:
+1. User watches the group list page and chooses a group that the user wants to join.
+2. User clicks the group on the group list page.
+3. If the group is ‘private’, a prompt comes up and the user should type the right password in it.
+4. User is redirected to the group detail page and reads details of the group.
+5. Since the user has not joined the group, there is a ‘Join’ button rather than an ‘Exit’ button.
+6. If the group is full, the ‘Join’ button is not activated.
+7. User can click the ‘Join’ button If the user is satisfied with the condition of the group.
+8. If the user clicks the button, the user joins the group. The user is still in the group detail page.
+#### Exceptions:
+* The password user typed in is wrong
+* Another user joins before the user clicks the join button
+#### Acceptance Test:
+* **Given** that the user is satisfied with the condition,
+* **When** the user clicks on Join button, 
+* **Then** The system updates the participant list of the target group, and the group list of the user in the database, and the user may view the target group in his/her myPage, and view the updated participant list, exit button in the group detail page
  
  
 ### Story #9 <br />
-
-Feature: Manage groups that users are currently joining
-
-Actor: Those who want to manage groups and check payment date
-
-Precondition: User is on “My Page”, and user should be already joining at least 1 group.
-
-Scenario:
-User enters “My page”.
-User can see personal infos like email and username.
-Underneath personal infos, the user can see a list of groups that he/she is currently joining on the left side of the page.
-System provides a list of groups with group name, OTT type, group maintenance period and price.
-If the user is a group leader, there is a crown icon on the left side of the component.
-When the user clicks one of the groups, the user is redirected to the “Group detail page” page.
-On the Right side of the page, there is a calendar which provides the user with next payment infos.
-
+#### Meta Specs:
+* Feature: Manage groups that users are currently joining
+* Actor: Those who want to manage groups and check payment date
+* Precondition: User is on “My Page”, and user should be already joining at least 1 group.
+#### Scenario:
+1. User enters “My page”.
+2. User can see personal infos like email and username.
+3. Underneath personal infos, the user can see a list of groups that he/she is currently joining on the left side of the page.
+4. System provides a list of groups with group name, OTT type, group maintenance period and price.
+5. If the user is a group leader, there is a crown icon on the left side of the component.
+6. When the user clicks one of the groups, the user is redirected to the “Group detail page” page.
+7. On the Right side of the page, there is a calendar which provides the user with next payment infos.
 
 ### Story #10<br />
-
-Feature: Quit group
-
-Actor: Those who want to leave group
-
-Precondition: User is currently joining a group, and is not a group leader.
-
-Trigger: click “Leave Group” button on “Group detail Page”
-
-Scenario:
-User that is one of group members(not group leader) can see red “Leave Group” button on “Group detail page”
-When the user clicks the button, a new modal pops up and asks the user to leave the group for sure.
-If the user clicks “yes”, user can leave the group.
-if the user clicks “no”, the modal would be just closed.
-
-Acceptance Test:
-Given that the user that is one of group members(not leader) is on the “group detail page” 
-When the user clicks on the “leave group” button and clicks “yes” on the modal
-Then the user’s info is deleted from the group database, and that group can recruit a new member.
+#### Meta Specs:
+* Feature: Quit group
+* Actor: Those who want to leave group
+* Precondition: User is currently joining a group, and is not a group leader.
+* Trigger: click “Leave Group” button on “Group detail Page”
+#### Scenario:
+1. User that is one of group members(not group leader) can see red “Leave Group” button on “Group detail page”
+2. When the user clicks the button, a new modal pops up and asks the user to leave the group for sure.
+3. If the user clicks “yes”, user can leave the group.
+4. if the user clicks “no”, the modal would be just closed.
+#### Acceptance Test:
+* **Given** that the user that is one of group members(not leader) is on the “group detail page” 
+* **When** the user clicks on the “leave group” button and clicks “yes” on the modal
+* **Then** the user’s info is deleted from the group database, and that group can recruit a new member.
 
 ### Story #11<br />
-Feature: Content recommendation
-Actor: Those who want to get content recommendation
-Precondition:  A User is logged in to the service, and in the “My Page” page.
-Scenario:
-User clicks a search field in the content tab
-User types in the title of a movie that he or she likes. titles of the movies in the database which match the input show up under the search field.
-User clicks the title of a movie that he or she likes. then, the movie poster appears in the first place of the “Favorites” list under the search field.
-Every time a new movie is added to the “Favorites” list, ML recommendation engine finds movies that the user might like and place them on the “Recommendation” list under the “Favorites” list.
-Exceptions:
-There is no such movie that matches the user input.
-Acceptance Test:
-Given a string which is a part of the movie title
-When the user types in each character
-Then the system shows the list of movies which match the user input
+#### Meta Specs:
+* Feature: Content recommendation
+* Actor: Those who want to get content recommendation
+* Precondition:  A User is logged in to the service, and in the “My Page” page.
+#### Scenario:
+1. User clicks a search field in the content tab
+2. User types in the title of a movie that he or she likes. titles of the movies in the database which match the input show up under the search field.
+3. User clicks the title of a movie that he or she likes. then, the movie poster appears in the first place of the “Favorites” list under the search field.
+4. Every time a new movie is added to the “Favorites” list, ML recommendation engine finds movies that the user might like and place them on the “Recommendation” list under the “Favorites” list.
+#### Exceptions:
+* There is no such movie that matches the user input.
+#### Acceptance Test:
+* **Given** a string which is a part of the movie title
+* **When** the user types in each character
+* **Then** the system shows the list of movies which match the user input
  
-Given a list of movies that the user likes.
-When a new movie is added to the list
-Then the list of recommended movies show on the “Recommendations” list.
+* **Given** a list of movies that the user likes.
+* **When** a new movie is added to the list
+* **Then** the list of recommended movies show on the “Recommendations” list.
 
 ## User Interface Requirements<br />
 Interface overview (built with Figma) : link
