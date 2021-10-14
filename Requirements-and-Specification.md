@@ -33,10 +33,11 @@ In general, we are targeting people who want to subscribe to OTT services but th
 
 ## User Stories<br />
 ### Story #1<br />
-Feature: Log in<br />
-Actor: Those who want to use the ‘Subroker’ service<br />
-Precondition: User has signed up before, but has not logged in yet & is in the Login/Sign up screen.<br />
-Scenario:<br />
+#### Meta Specs
+* Feature: Log in
+* Actor: Those who want to use the ‘Subroker’ service
+* Precondition: User has signed up before, but has not logged in yet & is in the Login/Sign up screen.
+#### Scenario:<br />
 1. When a user enters ‘Subroker’ website or tries to enter some other page of ‘Subroker’, the system displays log-in screen.
 2. User inputs email and password
 3. System checks inputs for validation.
