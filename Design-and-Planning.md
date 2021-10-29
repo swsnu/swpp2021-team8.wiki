@@ -16,9 +16,9 @@ Rectangles represent entity set and diamonds represent relationship set. Double 
 Each rectangle is a schema, consisting of attributes for the model. Underlined attributes indicate primary key. Data type for each field is specified in the bracket. (M2M refers to ManyToMany, FK refers to Foreign Key). Bidirectional arrow means many to many relations.
 
 #### Model column descriptions
-User: Column ‘favorites’ contains a many to many relation table connecting User and Movie instances. Column ‘mem_group’ contains a many to many relation table connecting User and Group instances where the user is a member of the group. Column ‘leader_group’ contains a many to many relation table connecting User and Group instances where the user is a leader of the group. 
-Group : Column 'leader' is a foreign key indicating the id of a group leader user. Column ‘members’ contains a many-to-many relation table connecting User and Group instances.
-Movie: 'user_id’' contains a many-to-many relation table connecting User and Movie instance. The id of users who liked this movie will be contained here. 
+- User: Column ‘favorites’ contains a many to many relation table connecting User and Movie instances. Column ‘mem_group’ contains a many to many relation table connecting User and Group instances where the user is a member of the group. Column ‘leader_group’ contains a many to many relation table connecting User and Group instances where the user is a leader of the group. 
+- Group : Column 'leader' is a foreign key indicating the id of a group leader user. Column ‘members’ contains a many-to-many relation table connecting User and Group instances.
+- Movie: 'user_id’' contains a many-to-many relation table connecting User and Movie instance. The id of users who liked this movie will be contained here. 
 
 ### View
 <img width="859" alt="Screen Shot 2021-10-29 at 6 17 52 PM" src="https://user-images.githubusercontent.com/77218372/139429775-9e30117b-ed78-4c22-9e2d-15a35899d662.png">
