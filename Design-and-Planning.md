@@ -7,6 +7,22 @@
 
 ## Design Details
 
+### E-R Diagram
+<img width="596" alt="Screen Shot 2021-10-29 at 6 20 38 PM" src="https://user-images.githubusercontent.com/77218372/139429476-3007b2ed-9c9f-43d7-a102-7eaf237cd033.png">
+Rectangles represent entity set and diamonds represent relationship set. Double lines represent total participation (eg. An review entity cannot exist unless it is related to a user entity, but not vice versa.). Numbers next to the line indicate mapping cardinality and underlined attributes indicate primary key.
+
+#### Model Relations
+<img width="480" alt="Screen Shot 2021-10-29 at 6 20 48 PM" src="https://user-images.githubusercontent.com/77218372/139429614-ebabd9f3-a04d-49ad-bfa2-4cbfedb03673.png">
+Each rectangle is a schema, consisting of attributes for the model. Underlined attributes indicate primary key. Data type for each field is specified in the bracket. (M2M refers to ManyToMany, FK refers to Foreign Key). Bidirectional arrow means many to many relations.
+
+#### Model column descriptions
+User: Column ‘favorites’ contains a many to many relation table connecting User and Movie instances. Column ‘mem_group’ contains a many to many relation table connecting User and Group instances where the user is a member of the group. Column ‘leader_group’ contains a many to many relation table connecting User and Group instances where the user is a leader of the group. 
+Group : Column 'leader' is a foreign key indicating the id of a group leader user. Column ‘members’ contains a many-to-many relation table connecting User and Group instances.
+Movie: 'user_id’' contains a many-to-many relation table connecting User and Movie instance. The id of users who liked this movie will be contained here. 
+
+### View
+<img width="859" alt="Screen Shot 2021-10-29 at 6 17 52 PM" src="https://user-images.githubusercontent.com/77218372/139429775-9e30117b-ed78-4c22-9e2d-15a35899d662.png">
+
 ### Url for each views
 
 - LogIn Page: /login
