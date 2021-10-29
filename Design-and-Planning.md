@@ -84,7 +84,7 @@
 ||/api/group/:id|get info of the group|X|edit the group|delete the group|
 ||/api/group/:id/user/:user-id|X|add a new user to group|X|delete a user from a group|
 |**Content**|/api/content|get list of contents for search|X|X|X|
-||/api/content/content_id|get a detail info of content|X|X|X|
+||/api/content/:content_id|get a detail info of content|X|X|X|
 ||/api/content/:user-id/recommendation|get recommended contents for the user|X|X|X|
 ||/api/content/:user-id/favorite|get favorite contents for the user|X|X|X|
 ||/api/content/trending|get trending contents|X|X|X|
