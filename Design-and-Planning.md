@@ -6,6 +6,8 @@
 
 
 ## Design Details
+### Data flow along with contents recommendation
+
 
 ### E-R Diagram
 <img width="596" alt="Screen Shot 2021-10-29 at 6 20 38 PM" src="https://user-images.githubusercontent.com/77218372/139429476-3007b2ed-9c9f-43d7-a102-7eaf237cd033.png">
