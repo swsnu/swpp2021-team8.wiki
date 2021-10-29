@@ -68,7 +68,7 @@
 ||addFavoriteContent(user id, content id)|Add a favorite content for user|
 ||deleteFavoriteContent(user id, content id)|Delete a favorite content for user|
 ||getTrendingContents()|Get list of contents received most favorites|
-||getContent(content id)|Get a specific content|
+||getContentDetail(content id)|Get a specific content detail|
 |**Review**|getReviews(content id)|Get list of reviews for contents|
 ||createReview(review)|Create a new review|
 ||editReview(review id, review content)|Edit the review|
