@@ -1,11 +1,16 @@
 ## Document Revision History<br />
-Rev. 1.0. `10/14/2021`
+Rev. 1.1. `10/29/2021`
 
-## Project Abstraction<br />
-**Subroker** is a service which gathers and maintains groups for subscribing OTT service. It also provides personal content recommendations, and suggests OTT services which have those contents. Users can create, edit and join the groups, and manage every group that he or she owns or participates in on the user information page. Monthly subscription fee and payment schedule is organized and easily checked from this page, too. Favorite movies list is available for each user, and a machine learning algorithm recommends new movies according to this list.
+## Project Abstraction<br /><br />
+**Subroker** is a service which gathers and maintains groups for subscribing OTT service, gives detailed information on the movies, and provides personal content recommendations<br /><br />
+ Users can create, edit and join the groups, and manage every group that he or she owns or participates in on the user information page. Monthly subscription fee and payment schedule is organized and easily checked from this page, too.<br /><br />
+ Subroker also provides a detailed page on every movie, including movie posters and information. Users can push the ‘Favorite’ button on each movie, write a review, and read other users’ ratings and reviews. It provides a monthly or daily rank of contents based on user data.<br /><br />
+ Favorite movies list is available for each user, and a machine learning algorithm recommends new movies according to this list. Users can find their recommended contents list on their MyPage, selected based on their favorite movies checked in the movie detail pages.<br /><br />
+
 
 ## Customer<br />
-In general, we are targeting people who want to subscribe to OTT services but think that paying 10 bucks alone per month is too much. With Subroker, people can find and join groups for OTT services that they want to use, and they can even create a new group as a group leader. Also, we expect people who want to know which contents would fit for them based on their favorite contents use our service.
+In general, we are targeting people who are interested in OTT contents. We are targeting those who want to subscribe to OTT services but think that paying 10 bucks alone per month is too much, who want to surf on a well curated movie information service, and who want to get recommendations on movies based on their tastes. With Subroker, people can find and join groups for OTT services that they want to use, and they can even create a new group as a group leader. We also expect people who would like to interact while marking favorites on movie contents, reading and writing reviews on them, and people who want to know which contents would fit for them based on their favorite contents use our service.
+
 
 ## Market Competitors<br />
 * **Buts**
@@ -25,10 +30,13 @@ In general, we are targeting people who want to subscribe to OTT services but th
 ### Differentiation from competitors.<br />
 * With Subroker, people can find which platforms are available for the content that they wish to watch.
 * People can search and filter groups easily.
-* Subroker has a content recommendation feature based on user data.
-* Subroker provides a list of OTT services which has recommended contents.
 * Every monthly payment of all participating groups are managed and organized in each user’s page.
+* Subroker has a content recommendation feature based on user data.
+* Subroker provides content curation, including information, rating, reviews on each content.
+* Users can communicate on each content information page, giving opinions on movies.
+* Subroker provides a list of OTT services which has recommended contents.
 * Fancy and attractive user interface based on color gradation theme which is also easy to use.
+
 
 ## User Stories<br />
 ### Story #1<br />
@@ -40,7 +48,7 @@ In general, we are targeting people who want to subscribe to OTT services but th
 1. When a user enters ‘Subroker’ website or tries to enter some other page of ‘Subroker’, the system displays log-in screen.
 2. User inputs email and password
 3. System checks inputs for validation.
-4. If either id or password is wrong, error message pops up and the user returns to log-in page.
+4. If either id or password is wrong, an error message pops up and the user returns to the log-in page.
 5. If id and password are both correct, the user is redirected to the main page.
  
 ### Story #2<br />
@@ -77,12 +85,11 @@ In general, we are targeting people who want to subscribe to OTT services but th
 #### Meta Specs:
 * Feature: Group Creation
 * Actor: Those who want to be a group leader and create a new group.
-* Precondition: A User is logged in.
 #### Scenario:
 1. User clicks a ‘Create a Group’’ button on the group list page.
 2. User is redirected to a group creation page and selects a OTT service from a list of icons to make a group with
 3. User selects a membership plan (deactivated until the user selects an OTT service) from a drop-down menu, which is determined from the previously selected OTT service.
-4. User selects the number of group members from a drop-down menu, and types in a monthly payment fee. The maximum group member in the list is determined from the previously selected membership plan Also, he or she selects the subscription period of the group from the date selection field.
+4. User selects the number of group members from a drop-down menu, and types in a monthly payment fee. The maximum group member in the list is determined from the previously selected membership plan. Also, he or she selects the subscription period of the group from the date selection field.
 5. User selects whether the group is public or private from a checkbox. If he or she selects a private, group password field and group password check field appears. User types in a password twice, and if two passwords are not identical, an “Invalid” message is displayed.
 6. User types in a group name and a group description in each field.
 7. User clicks the “Confirm” button. a pop-up displays “Group creation succeeded” or “Group creation failed”. If group creation is successful, the group information that the user provided is saved in DB and the group is shown on the group list page.
@@ -100,9 +107,9 @@ In general, we are targeting people who want to subscribe to OTT services but th
 * Actor: Those who want to modify the group information.
 * Precondition: A User is the leader of the group to edit.
 #### Scenario:
-1. User clicks a ‘Edit a Group’’ button on the group detail page. This button is only shown to the group leader.
+1. User clicks a ‘Edit a Group’ button on the group detail page. This button is only shown to the group leader.
 2. User is redirected to a group edit page, which already contains every information about the group in the drop-down menus and text fields.
-3. User modifies the information on each field, except the OTT service and the membership plan. Aslo, user cannot decrease the maximum number of group members below current number of group members.
+3. User modifies the information on each field, except for the OTT service and the membership plan. Aslo, user cannot decrease the maximum number of group members below current number of group members.
 4. If there is any difference from original data, a confirm button is activated. Otherwise, the confirm button is deactivated and only a cancel button is activated.
 5. User clicks the “Confirm” button. a pop-up displays “Group edit succeeded” or “Group edit failed”. If group edit is successful, the group information that the user modified is saved in DB and the changed group information is shown on the group list and group detail page.
 #### Exceptions:
@@ -120,21 +127,47 @@ In general, we are targeting people who want to subscribe to OTT services but th
  
 ### Story #6<br />
 #### Meta Specs:
-* Feature: Group Deletion
+* Feature: Group Deletion 1
 * Actor: Those who want to delete a group
 * Precondition:  A User is the leader of the group to delete.
 #### Scenario:
 1. User clicks a ‘Delete a Group’’ button on the group detail page. This button is only shown to the group leader.
-2. Confirmation pop-up with confirm and cancel button shows up. If the user clicks the cancel button, the pop-up goes down and gets back to the group detail page.
-3. User clicks the “Confirm” button. a pop-up displays “Group delete succeeded” or “Group delete failed”. If group delete is successful, the group information of the group is deleted from DB and the group disappears from the group list page.
+2. Confirmation pop-up with confirm and cancel button shows up. 
+3. If the user clicks the cancel button, the pop-up goes down and gets back to the group detail page.
+4. if the user clicks the “Confirm” button. a pop-up displays “Group delete succeeded”. 
+5. Even if group delete is successful, The group is not deleted immediately.
+6. When the payday comes, the group is deleted.
+
 #### Exceptions:
-* User clicks “cancel” button”
+*The user exits the page during the process
+
 #### Acceptance Test:
-* **Given** a logged in user is in the group detail page of a group which the user is a group leader.
+* **Given** a logged in user in the group detail page where the user is a leader of.
 * **When** the user clicks “Delete a Group” - “Confirm” button
-* **Then** the system deletes an entry in DB with the information of the group, and displays whether the delete process is successful or not.
+* **Then** the system puts the ‘will_be_deleted’ field of the group information to be true in the groups table of the DB.
+* **Given** a group of which the ‘will_be_deleted’ field is true
+* **When** the payday comes, 
+* **Then** the system deletes an entry of the group in DB, and displays whether the delete process is successful or not.
 
 ### Story #7<br />
+#### Meta Specs:
+* Feature: Group Deletion 2
+* Actor: Those who are members of the will-be-deleted group.
+* Precondition: A User is a member of a group, and the group leader confirmed deletion of the group, and the group is not yet deleted.
+
+#### Scenario:
+1. When user logs in,
+2. The number icon on the navigation bar informs the user the number of not will-be-deleted-groups and will-be-deleted-groups where the user belongs.
+3. When user redirects to myPage, 
+4. The user can check the change of the color of will-be-deleted groups, different from normal groups.
+5. When the payday of a given will-be-deleted group comes, the group icon is deleted, and the number icon decreases.
+
+#### Acceptance Test:
+* **Given** a logged in user who is a member of a group whose ‘will_be_deleted’ field is set true.
+* **When** the user logs in and redirects to any page,
+* **Then** the system gets the number of groups of which the ‘will_be_deleted’ field is set true, and of which the user is a member, from the DB.
+
+### Story #8<br />
 #### Meta Specs:
 * Feature: Group Search
 * Actor: Those who want to search for groups
@@ -153,7 +186,7 @@ In general, we are targeting people who want to subscribe to OTT services but th
 * **When** the user clicks on Search button, 
 * **Then** the system should show the filtered group list from the database
 
-### Story #8 <br />
+### Story #9 <br />
 #### Meta Specs:
 * Feature: Group Join
 * Actor: Those who want to join a new subscription group
@@ -171,12 +204,12 @@ In general, we are targeting people who want to subscribe to OTT services but th
 * The password user typed in is wrong
 * Another user joins before the user clicks the join button
 #### Acceptance Test:
-* **Given** that the user is satisfied with the condition,
+* **Given** the user is satisfied with the condition,
 * **When** the user clicks on Join button, 
 * **Then** The system updates the participant list of the target group, and the group list of the user in the database, and the user may view the target group in his/her myPage, and view the updated participant list, exit button in the group detail page
  
  
-### Story #9 <br />
+### Story #10 <br />
 #### Meta Specs:
 * Feature: Manage groups that users are currently joining
 * Actor: Those who want to manage groups and check payment date
@@ -190,7 +223,7 @@ In general, we are targeting people who want to subscribe to OTT services but th
 6. When the user clicks one of the groups, the user is redirected to the “Group detail page” page.
 7. On the Right side of the page, there is a calendar which provides the user with next payment infos.
 
-### Story #10<br />
+### Story #11<br />
 #### Meta Specs:
 * Feature: Quit group
 * Actor: Those who want to leave group
@@ -206,26 +239,119 @@ In general, we are targeting people who want to subscribe to OTT services but th
 * **When** the user clicks on the “leave group” button and clicks “yes” on the modal
 * **Then** the user’s info is deleted from the group database, and that group can recruit a new member.
 
-### Story #11<br />
+### Story #12<br />
 #### Meta Specs:
 * Feature: Content recommendation
 * Actor: Those who want to get content recommendation
-* Precondition:  A User is logged in to the service, and in the “My Page” page.
+* Precondition: A User is in “Main Page Content tab”
 #### Scenario:
-1. User clicks a search field in the content tab
-2. User types in the title of a movie that he or she likes. titles of the movies in the database which match the input show up under the search field.
-3. User clicks the title of a movie that he or she likes. then, the movie poster appears in the first place of the “Favorites” list under the search field.
-4. Every time a new movie is added to the “Favorites” list, ML recommendation engine finds movies that the user might like and place them on the “Recommendation” list under the “Favorites” list.
+1. Users click the content tab button in “Main Page”, then Main Page will be shifted to Content.
+2. According to user's favorite content info, system will recommend about 5 movies to user
+3. when user clicks one of recommended content, then user will be redirected to content detail. 
 #### Exceptions:
 * There is no such movie that matches the user input.
+* There is no user’s favorite content info
+
+### Story #13<br />
+#### Meta Specs:
+* Feature: Check user’s favorite contents
+* Actor: Those who want to manage their favorite contents
+* Precondition: User is on “My Page”, and user should have at least one favorite contents
+
+#### Scenario:
+1. User enters “My page”.
+2. Underneath personal infos, groups lists and calendar, users can see contents that they have marked as favorites.
+3. When users click one of favorite contents, they will be redirected to content’s detail page.
+
+### Story #14 <br />
+#### Meta Specs:
+* Feature: Content Detail
+* Actor: Those who want to get detailed information about a content.
+#### Scenario:
+1. User clicks a content in any page,
+2. Then the user redirects to the detail page of the selected content.
+3. The page contains content title, content poster, content description, supporting platforms information, Favorite button, Favorite count, user reviews, user review input, back button, so the user can read all the information on the page.
+4. If User has clicked the Favorite button odd times before, the button Icon is filled.
+5. If User has clicked the Favorite button even times(including zero time) before, the button Icon is not filled.
+6. If User clicks a back button, then the user redirects to the previous page.
+
+#### Exceptions:
+* DB has the content information partially
+
+### Story #15 <br />
+#### Meta Specs:
+* Feature: Content Favorite Check
+* Actor: Those who want to set Favorite on a content.
+* Precondition: a user is at a content detail page, and has not set favorite(or canceled favorite) on the content.
+
+#### Scenario:
+1. The Favorite button icon is not filled.
+2. User clicks the Favorite button in the content detail page
+3. Then the icon is filled, and the favorite count gets +1.
 #### Acceptance Test:
-* **Given** a string which is a part of the movie title
-* **When** the user types in each character
-* **Then** the system shows the list of movies which match the user input
- 
-* **Given** a list of movies that the user likes.
-* **When** a new movie is added to the list
-* **Then** the list of recommended movies show on the “Recommendations” list.
+* **Given** the user has not set favorite to the content
+* **When** the user clicks the button
+* **Then** the system updates the content favorite count field, and user-content relation. 
+
+### Story #16 <br />
+#### Meta Specs:
+* Feature: Content Favorite Uncheck
+* Actor: Those who want to reset Favorite on a content.
+* Precondition: a user is at a content detail page, and has set ‘favorite’ on the content.
+#### Scenario:
+1. The Favorite button icon is filled.
+2. User clicks the Favorite button in the content detail page
+3. Then the icon is set not to be filled, and the favorite count gets -1.
+#### Acceptance Test:
+* **Given** the user has set favorite to the content
+* **When** the user clicks the button
+* **Then** the system updates the content favorite count field, and user-content relation. 
+
+### Story #17 <br />
+#### Meta Specs:
+* Feature: Write Review
+* Actor: Those who want to write a review for a movie.
+* Precondition: A user is at the movie detail page.
+
+#### Scenario:
+1. Below movie detail, the user can write a movie review in the blank space.
+2. User clicks the Write button.
+3. User’s review is shown on the page with the user’s name.
+
+#### Acceptance Test:
+* **Given** the user has entered a movie detail page
+* **When** the user writes review and clicks write button
+* **Then** the system creates a new review in DB with the user info related.
+
+### Story #18 <br />
+#### Meta Specs:
+* Feature: Edit Review
+* Actor: Those who want to edit a review that they wrote for a movie.
+* Precondition: A user wrote a review for a movie and is on that movie’s detail page.
+#### Scenario:
+1. User clicks the Edit button next to the review the user wants to edit.
+2. User edits the content of the review in the input space, filled with the user's previous written review.
+3. When the user is done editing, the user clicks the write button.
+4. User’s edited review is shown on the page.
+#### Acceptance Test:
+* **Given** the user has written a review for a movie and entered that movie’s detail page
+* **When** the user clicks edit, the input space filled with the user's previously written review appears. 
+* **When** user edits review and clicks write button
+* **Then** the system updates the review’s content in DB and immediately shows the modified review on the page.
+
+### Story #19 <br />
+#### Meta Specs:
+* Feature: Delete Review
+* Actor: Those who want to delete a review that they wrote for a movie.
+* Precondition: A user wrote a review for a movie and is on that movie’s detail page .
+#### Scenario:
+1. User clicks the Delete button next to the review the user wants to delete.
+2. The review is removed from the page right away.
+#### Acceptance Test:
+* **Given** the user has written a review for a movie and entered that movie’s detail page
+* **When** the user clicks delete
+* **Then** the system deletes the review from DB and immediately removes it from the page.<br /><br />
+
 
 ## User Interface Requirements<br />
 **Interface overview (built with Figma) : [link](https://www.figma.com/proto/p2QpjLgPHn0shFwRTQITSk/소개원실?page-id=0%3A1&node-id=2%3A2&viewport=241%2C48%2C0.06&scaling=min-zoom&starting-point-node-id=2%3A2)**
