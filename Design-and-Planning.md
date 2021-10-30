@@ -7,7 +7,8 @@
 
 ## Design Details
 ### Data flow along with contents recommendation
-<img width = "700" alt="data flow" src="https://github.com/swsnu/swpp2021-team8/blob/master/UI/data%20flow.png"><br />
+
+<img width = "700" alt="data flow" src="https://user-images.githubusercontent.com/58943910/139523073-48654a98-ddf0-404b-adc9-d0e8f720a745.png"><br />
 When User selects favorite contents, backend sends those contents labels to ML feature, and saves those favorite infos to DB.
 ML Algorithm returns similar contents to the contents to backend, and backend wraps up the data as recommendation for User.
 On the other hand, backend gets ranking infos from DB, and wraps the data as trending for User. In some cases, for example a content is new, backend saves it to the DB.
