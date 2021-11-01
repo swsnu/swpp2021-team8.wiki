@@ -52,11 +52,11 @@ Use it all the time
 ## Git workflow
 
 1. 해결하고자 하는 문제(기능 개발 / 버그 픽스 등등)을 이슈에 올린다
-2. 이슈에 대한 답글로 누가 해결할 건지(A) assign한다.
+2. 누가 해결할 건지(A) assign한다.
 3. A는 브랜치를 판다 (깃 브랜치 네이밍 컨벤션 엄수합시다)
 4. 개발이 끝나면 PR을 날린다 (빠른 확인을 위해 카톡으로도 한 번 말해주세용)
 5. 커밋메시지 작성:   
-#[issue no]: 뭔가 했다 #Issue 34: Implemented wardrobe page
+#[issue no]: 뭔가 했다(#Issue 34: Implemented wardrobe page)
 6. 코드리뷰를 한다
 7. 코드리뷰 결과 확인하고 필요하면 수정한 다음(c-f 반복) 개발한 본인이 머지한다
 8. 이슈를 close한다! (짠!)
