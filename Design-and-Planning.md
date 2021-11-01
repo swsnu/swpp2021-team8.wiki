@@ -43,10 +43,10 @@ Each rectangle is a schema, consisting of attributes for the model. Underlined a
 ### Component List
 
 #### Container
-[!Containers Image](https://github.com/swsnu/swpp2021-team8/blob/master/UI/Containers.drawio.png)
+![Containers Image](https://github.com/swsnu/swpp2021-team8/blob/master/UI/Containers.drawio.png)
 
 #### Components
-[!Component Image](https://github.com/swsnu/swpp2021-team8/blob/master/UI/Components.drawio.png)
+![Component Image](https://github.com/swsnu/swpp2021-team8/blob/master/UI/Components.drawio.png)
 
 ### Services
 
