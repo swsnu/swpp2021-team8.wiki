@@ -4,7 +4,7 @@
 1.3. <br />
 1.4. UI Design<br />
 # 2. Demo
-For the midterm presentation, we will first show what our website will look like when it’s done. We’ll use figma to show our user interface and explain how our service works. We’ll be explaining what the users can do on our service and how it can be appealing to the users. We’re also going to talk about how we're going to implement such features. The overall service explanation will consist of 2 big parts: group and contents.<br/ >
+For the midterm presentation, we will first show what our website will look like when it’s done. We’ll use figma to show our user interface and explain how our service works. We’ll be explaining what the users can do on our service and how it can be appealing to the users. We’re also going to talk about how we're going to implement such features. The overall service explanation will consist of 2 big parts: group and contents.<br />
 Next, we’ll try to show our homepage that we have made so far. It will mainly include group related features only. 
 
 # 3. Things To Do
