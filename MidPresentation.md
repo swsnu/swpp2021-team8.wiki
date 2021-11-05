@@ -1,4 +1,6 @@
+The midterm presentation contains three part: What we have done, Demo of our current state, and Things to do next.
 # 1. Past Works
+Since this presentation is our first team presentation, we will briefly explain the subject of the project, the features we have implemented, and .
 1.1. Subject: Subroker - managing groups for subscription<br />
 1.2. Adding Feature: Contents recommendation via favorites<br />
 1.3. <br />
