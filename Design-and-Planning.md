@@ -1,5 +1,6 @@
 ## Document Revision History
 - Rev 1.0 2021-10-30 - Initial submission
+- Rev 1.1 2021-11-08 - Update API docs, add system architecture Image, and change DB model
 
 
 
@@ -99,31 +100,32 @@ Each rectangle is a schema, consisting of attributes for the model. Underlined a
 ### APIs
 |**Model**|**API**|**GET**|**POST**|**PUT**|**DELETE**|
 |------|------|------|------|------|------|
-|**User**|/api/user|get user’s login status|create a new user|X|X|
-||/api/user/login|X|user login|X|X|
-||/api/user/logout|user logout|X|X|X|
-|**Group**|/api/group|get array of groups|create a new group|X|X|
-||/api/group/:id|get info of the group|X|edit the group|delete the group|
-||/api/group/:id/user/:user-id|X|add a new user to group|X|delete a user from a group|
-|**Content**|/api/content|get list of contents for search|X|X|X|
-||/api/content/:content_id|get a detail info of content|X|X|X|
-||/api/content/:user-id/recommendation|get recommended contents for the user|X|X|X|
-||/api/content/:user-id/favorite|get favorite contents for the user|X|X|X|
-||/api/content/trending|get trending contents|X|X|X|
-||/api/content/:user-id/favorite/:content-id|X|add favorite content to user|X|delete favorite content from user|
-||/api/content/:content_id/review|Get reviews for following content|X|X|X|
-|**Review**|/api/review|X|create a new review|X|X|
-||/api/review/review_id|X|X|edit the review|delete the review|
+|**User**|/api/user/|get user’s login status|X|X|X|
+||/api/login/|X|user log|X|X|
+||/api/logout/|user logout|X|X|X|
+||/api/signup/|X|user sign up|X|X|
+||/api/token/|Get token|X|X|X|
+|**Group**|/api/group/|get array of groups|create a new group|X|X|
+||/api/group/:group_id/|get info of the group|X|edit the group|delete the group|
+||/api/group/:group_id/user/|X|X|add a new user to group|delete a user from a group|
+|**Content**|/api/content/|get list of contents for search|X|X|X|
+||/api/content/:content_id/|get a detail info of content|X|X|X|
+||/api/content/:user-id/recommendation/|get recommended contents for the user|X|X|X|
+||/api/content/:user-id/favorite/|get favorite contents for the user|X|X|X|
+||/api/content/:user-id/favorite/:content-id/|X|X|add favorite content to user|delete favorite content from user|
+||/api/content/trending/|get trending contents|X|X|X|
+|**Review**|/api/content/:content_id/review/|Get reviews for following content|create a new review|X|X|
+||/api/review/review_id/|Get specified review info|X|edit the review|delete the review|
 
 ## Planning
 
 ### Implementation Plan
 |**Page**|**Task**|**Priority**|**Time(days)**|**Sprint**|**Assignees**|**Finished**|
 |---|---|---|---|---|---|---|
-|**Login**|	Log in user|	Low|	1|	3|	허주영| X|	
-|	|Log out user|	Low|	1|	3|	허주영| X|
-|**SignUp**|	Create new user	|Low|	1|	3|	허주영| X|	
-|	|Redirection login on error|	Low|	2|	3|	허주영| X|
+|**Login**|	Log in user|	Low|	1|	3|	허주영| O|	
+|	|Log out user|	Low|	1|	3|	허주영| O|
+|**SignUp**|	Create new user	|Low|	1|	3|	허주영| O|	
+|	|Redirection login on error|	Low|	2|	3|	허주영| O|
 |**MainPage**|	Component interface design (Content tab)|	Low|	1|	3|	나혜주| X|	
 |	|Component interface design (Group tab|)	Low|	1|	3|	나혜주| X|	
 |	|Get GroupList data|	High|	2|	3|	나혜주| X|	
@@ -132,8 +134,8 @@ Each rectangle is a schema, consisting of attributes for the model. Underlined a
 |	|Get trending contents|	Mid|	1|	4|	최치원| X|	
 |	|Implement Content Search|	Low|	2|	4|	최치원| X|
 |**MyPage**|	Component interface design|	Low|	2|	3|	최치원| X|
-|	|Show user info (id, user name) on top|	Low|	1|	3|	최치원| X|
-|	|Mark payday on calendar|	Low|	3|	5|	최치원| X|
+|	|Show user info (id, user name) on top|	Low|	1|	3|	최치원| O|
+|	|Mark payday on calendar|	Low|	3|	5|	최치원| O|
 |	|Show favorite contents list|	Low|	1|	3|	최치원| X|
 |	|Show my group list|	Mid|	1|	3|	최치원| X|	
 |**GroupDetail**|	Component interface design|	Low|	1|	3|	최치원| X|
@@ -153,9 +155,9 @@ Each rectangle is a schema, consisting of attributes for the model. Underlined a
 |	|add a new review|	Low|	1|	5|	허주영| X|
 |	|edit review|	Low|	1|	5|	허주영| X|
 |	|delete review|	Low|	1|	5|	허주영| X|
-|**Header**|	Component interface design|	Low|	2|	3	|허주영| X|
+|**Header**|	Component interface design|	Low|	2|	3	|허주영| O|
 |	|Show current group status|	Low|	1|	3|	허주영| X|
-|	|Add main page, my page, log out buttons|	Low|	1|	3|	허주영| X|
+|	|Add main page, my page, log out buttons|	Low|	1|	3|	허주영| O|
 
 ### Testing Plan
 
