@@ -7,8 +7,9 @@
 
 
 ## Design Details
+### System Architecture
+<img width = "700" alt="system architecture" src="https://user-images.githubusercontent.com/58943910/140736188-85c41812-7b7c-42e3-9f7a-a9d37983acfe.png"><br />
 ### Data flow along with contents recommendation
-
 <img width = "700" alt="data flow" src="https://user-images.githubusercontent.com/58943910/139523073-48654a98-ddf0-404b-adc9-d0e8f720a745.png"><br />
 When User selects favorite contents, backend sends those contents labels to ML feature, and saves those favorite infos to DB.
 ML Algorithm returns similar contents to the contents to backend, and backend wraps up the data as recommendation for User.
