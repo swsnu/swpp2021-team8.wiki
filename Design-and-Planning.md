@@ -16,11 +16,11 @@ ML Algorithm returns similar contents to the contents to backend, and backend wr
 On the other hand, backend gets ranking infos from DB, and wraps the data as trending for User. In some cases, for example a content is new, backend saves it to the DB.
 
 ### E-R Diagram
-<img width="596" alt="Screen Shot 2021-10-29 at 6 20 38 PM" src="https://user-images.githubusercontent.com/77218372/139429476-3007b2ed-9c9f-43d7-a102-7eaf237cd033.png"><br />
+<img width="848" alt="Screen Shot 2021-11-13 at 2 25 54 PM" src="https://user-images.githubusercontent.com/77218372/141607000-7ad252d4-27de-41d3-942a-0b4658b2a8b9.png"><br />
 Rectangles represent entity set and diamonds represent relationship set. Double lines represent total participation (eg. An review entity cannot exist unless it is related to a user entity, but not vice versa.). Numbers next to the line indicate mapping cardinality and underlined attributes indicate primary key.
 
 #### Model Relations
-<img width="480" alt="Screen Shot 2021-10-29 at 6 20 48 PM" src="https://user-images.githubusercontent.com/77218372/139429614-ebabd9f3-a04d-49ad-bfa2-4cbfedb03673.png"><br />
+<img width="629" alt="Screen Shot 2021-11-13 at 2 29 55 PM" src="https://user-images.githubusercontent.com/77218372/141607003-439c2674-6632-4757-8866-bbc0fb174b2a.png"><br />
 Each rectangle is a schema, consisting of attributes for the model. Underlined attributes indicate primary key. Data type for each field is specified in the bracket. (M2M refers to ManyToMany, FK refers to Foreign Key). Bidirectional arrow means many to many relations.
 
 #### Model column descriptions
