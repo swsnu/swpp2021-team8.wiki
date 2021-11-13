@@ -25,7 +25,7 @@ Each rectangle is a schema, consisting of attributes for the model. Underlined a
 
 #### Model column descriptions
 - User: Column ‘favorites’ contains a many to many relation table connecting User and Movie instances. Column ‘mem_group’ contains a many to many relation table connecting User and Group instances where the user is a member of the group. Column ‘leader_group’ contains a many to many relation table connecting User and Group instances where the user is a leader of the group. 
-- Group : Column 'leader' is a foreign key indicating the id of a group leader user. Column ‘members’ contains a many-to-many relation table connecting User and Group instances.
+- Group : Column 'leader' is a foreign key indicating the id of a group leader user. Column ‘members’ contains a many-to-many relation table connecting User and Group instances. Column 'membership' contains a one-to-one relation with Ott table.
 - Movie: 'user_id’' contains a many-to-many relation table connecting User and Movie instance. The id of users who liked this movie will be contained here. 
 
 ### View
