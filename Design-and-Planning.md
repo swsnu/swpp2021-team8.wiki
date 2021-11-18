@@ -1,9 +1,7 @@
 ## Document Revision History
 - Rev 1.0 2021-10-30 - Initial submission
 - Rev 1.1 2021-11-08 - Update API docs, add system architecture Image, and change DB model
-
-
-
+- Rev 1.2 2021-11-18 - Update Implement plan until today
 
 
 ## Design Details
