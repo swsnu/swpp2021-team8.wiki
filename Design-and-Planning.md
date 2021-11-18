@@ -127,20 +127,20 @@ Each rectangle is a schema, consisting of attributes for the model. Underlined a
 |	|Log out user|	Low|	1|	3|	허주영| O|
 |**SignUp**|	Create new user	|Low|	1|	3|	허주영| O|	
 |	|Redirection login on error|	Low|	2|	3|	허주영| O|
-|**MainPage**|	Component interface design (Content tab)|	Low|	1|	3|	나혜주| X|	
-|	|Component interface design (Group tab|)	Low|	1|	3|	나혜주| X|	
-|	|Get GroupList data|	High|	2|	3|	나혜주| X|	
-|	|Implement GroupSearch|	Low|	2|	3|	나혜주| X|	
+|**MainPage**|	Component interface design (Content tab)|	Low|	1|	3|	나혜주| O|	
+|	|Component interface design (Group tab)|	Low|	1|	3|	나혜주| O|	
+|	|Get GroupList data|	High|	2|	3|	나혜주| O|	
+|	|Implement GroupSearch|	Low|	2|	3|	나혜주| O|	
 |	|Get recommendation contents|	High|	4|	3,4|	최치원, 허주영, 나혜주| X|	
 |	|Get trending contents|	Mid|	1|	4|	최치원| X|	
 |	|Implement Content Search|	Low|	2|	4|	최치원| X|
-|**MyPage**|	Component interface design|	Low|	2|	3|	최치원| X|
+|**MyPage**|	Component interface design|	Low|	2|	3|	최치원| O|
 |	|Show user info (id, user name) on top|	Low|	1|	3|	최치원| O|
 |	|Mark payday on calendar|	Low|	3|	5|	최치원| O|
 |	|Show favorite contents list|	Low|	1|	3|	최치원| X|
 |	|Show my group list|	Mid|	1|	3|	최치원| X|	
-|**GroupDetail**|	Component interface design|	Low|	1|	3|	최치원| X|
-|	|Get selected group data|	Mid|	1|	3|	최치원| X|
+|**GroupDetail**|	Component interface design|	Low|	1|	3|	최치원| O|
+|	|Get selected group data|	Mid|	1|	3|	최치원| O|
 |	|Join Group|	High|	2|	3|	최치원| X|
 |	|Quit Group|	Mid|	1|	3|	최치원| X|	
 |**Group Edit**|	Edit Group mode interface (same as create group)|	Low|	1|	3|	나혜주| X|
